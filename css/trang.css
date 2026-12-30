@@ -125,3 +125,8 @@ footer{background:var(--go-dam);color:var(--giay);padding:2rem 0}
   html{scroll-behavior:auto}
   .leo{animation:none}
 }
+
+/* Video giới thiệu cốt truyện */
+.doan-phim{margin-top:clamp(2.5rem,6vw,4rem)}
+.doan-phim iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--go-dam);border:4px solid var(--go);border-radius:18px}
+.doan-phim p{margin-top:.8rem}
